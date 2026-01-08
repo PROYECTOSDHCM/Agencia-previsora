@@ -1,0 +1,7 @@
+{
+  "name": "Ecosistema Previsional Pro",
+  "description": "Una plataforma integral para agencias comerciales previsionales, diseñada para gestionar trámites de pensión, salud y riesgos laborales con auditoría de triple validación (3-Way Match).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
